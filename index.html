@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lolomoi — A Pursuit in Three Acts</title>
+<meta name="description" content="A bubble-bound reverie. Three peculiar souls. Nine deco rooms. lolomoi is a film-noir / art-deco arcade game in the manner of Edward Gorey.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="site/playbill.css">
+<link rel="stylesheet" href="site/index.css">
+</head>
+<body>
+
+<div data-slot="header"></div>
+
+<!-- ============ COVER ============ -->
+<section class="cover">
+  <div class="cover-inner">
+    <div class="cover-presenting deco-eyebrow">— A Picture in Bubbles —</div>
+
+    <div class="cover-rule"></div>
+
+    <h1 class="cover-title">lolomoi</h1>
+
+    <div class="cover-rule"></div>
+
+    <div class="cover-tag deco-subtitle">A Pursuit in Three Acts</div>
+
+    <div class="cover-cast">
+      <div class="cast-line">starring</div>
+      <div class="cast-names">
+        Widow Eloise · Mr. Augustus Brine · Little Ink
+      </div>
+      <div class="cast-line">with a chorus of clockwork goons</div>
+    </div>
+
+    <div class="cover-cta">
+      <a href="play.html" class="btn-marquee">Step Inside</a>
+      <a href="cast.html" class="btn-ghost">Meet the Cast</a>
+    </div>
+
+    <div class="cover-credit">
+      Filmed in <span style="color: var(--gold)">Brass &amp; Gold</span> · Approved by the Bureau of Strange Reveries · Lot Nº 1934
+    </div>
+  </div>
+
+  <!-- Big art deco starburst behind everything -->
+  <div class="cover-sun" aria-hidden="true">
+    <svg viewBox="0 0 800 800" fill="none">
+      <g stroke="currentColor" stroke-width="0.6" opacity="0.5">
+        ${Array.from({length:48}).map((_,i)=>'').join('')}
+      </g>
+    </svg>
+  </div>
+</section>
+
+<!-- ============ THREE ACTS TEASER ============ -->
+<section class="acts page">
+  <div class="acts-header">
+    <div class="deco-eyebrow">— The Programme —</div>
+    <h2 class="acts-title">Three Acts. Nine Rooms. Endless Bubbles.</h2>
+    <div class="deco-divider"><span>✦ ✦ ✦</span></div>
+  </div>
+
+  <div class="acts-grid">
+    <article class="act">
+      <div class="act-numeral">I</div>
+      <div class="act-title">The Underbelly</div>
+      <div class="act-rooms">Below 42nd Street · The Speakeasy Stairs · The Boiler Room</div>
+      <p class="act-blurb">She begins below the city — among forgotten platforms and hissing pipes — where the clockwork goons patrol the dust.</p>
+    </article>
+
+    <article class="act act-mid">
+      <div class="act-numeral">II</div>
+      <div class="act-title">Above the Smoke</div>
+      <div class="act-rooms">The Penthouse · The Rooftop · The Marquee</div>
+      <p class="act-blurb">Climb to the rooftops where champagne is poured into the wind, and the marquee lights flicker in time with her bubbles.</p>
+    </article>
+
+    <article class="act">
+      <div class="act-numeral">III</div>
+      <div class="act-title">Behind the Curtain</div>
+      <div class="act-rooms">The Backstage Catwalks · The Hall of Mirrors · The Brass Cage</div>
+      <p class="act-blurb">The final reel. Mirrors multiply her enemies; brass cages descend; the orchestra plays on, oblivious.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ MECHANIC POSTERS ============ -->
+<section class="mechanics page">
+  <div class="mech-header">
+    <div class="deco-eyebrow">— Of Bubbles, Three Varieties —</div>
+    <div class="deco-divider"><span>✦</span></div>
+  </div>
+
+  <div class="mech-grid">
+    <div class="mech-card mech-tesla">
+      <div class="mech-icon">
+        <svg viewBox="0 0 80 80">
+          <circle cx="40" cy="40" r="28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M 40 16 L 36 36 L 44 36 L 38 60 L 48 38 L 40 38 L 46 16 Z" fill="currentColor"/>
+        </svg>
+      </div>
+      <div class="mech-name">The Tesla</div>
+      <div class="mech-tag">— flies sideways with a crack —</div>
+      <p class="mech-blurb">Born of borrowed lightning. Bursts horizontally, in the direction you are not facing.</p>
+    </div>
+
+    <div class="mech-card mech-ember">
+      <div class="mech-icon">
+        <svg viewBox="0 0 80 80">
+          <circle cx="40" cy="40" r="28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M 40 18 Q 52 30 50 44 Q 50 58 40 60 Q 30 58 30 44 Q 28 30 40 18 Z" fill="currentColor"/>
+          <circle cx="40" cy="46" r="5" fill="var(--ink)"/>
+        </svg>
+      </div>
+      <div class="mech-name">The Ember</div>
+      <div class="mech-tag">— scatters along the floor —</div>
+      <p class="mech-blurb">A cigarette ember in glass. Drops a creeping flame that licks the floorboards.</p>
+    </div>
+
+    <div class="mech-card mech-champagne">
+      <div class="mech-icon">
+        <svg viewBox="0 0 80 80">
+          <circle cx="40" cy="40" r="28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="40" cy="38" r="14" fill="currentColor" opacity="0.4"/>
+          <circle cx="33" cy="33" r="3" fill="currentColor"/>
+          <circle cx="44" cy="40" r="2" fill="currentColor"/>
+          <circle cx="38" cy="46" r="2.5" fill="currentColor"/>
+        </svg>
+      </div>
+      <div class="mech-name">The Champagne</div>
+      <div class="mech-tag">— flows like a flute upended —</div>
+      <p class="mech-blurb">A flood of effervescence. Washes downstream, carrying goons in its tide.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="finale page page-narrow">
+  <div class="finale-card frame-card">
+    <div class="deco-corner tl"><svg viewBox="0 0 28 28"><path d="M 0 12 L 0 0 L 12 0 M 4 0 L 4 8 L 12 8" stroke-width="1.2"/></svg></div>
+    <div class="deco-corner tr"><svg viewBox="0 0 28 28"><path d="M 0 12 L 0 0 L 12 0 M 4 0 L 4 8 L 12 8" stroke-width="1.2"/></svg></div>
+    <div class="deco-corner bl"><svg viewBox="0 0 28 28"><path d="M 0 12 L 0 0 L 12 0 M 4 0 L 4 8 L 12 8" stroke-width="1.2"/></svg></div>
+    <div class="deco-corner br"><svg viewBox="0 0 28 28"><path d="M 0 12 L 0 0 L 12 0 M 4 0 L 4 8 L 12 8" stroke-width="1.2"/></svg></div>
+
+    <div class="deco-eyebrow">— Curtain Up —</div>
+    <h3 class="finale-title">The Bubbles Are Waiting.</h3>
+    <p class="finale-prose">
+      No tickets, no admission. Step inside the salon and pursue the goons through the smoke.
+      Tap. Bubble. Burst. Encore.
+    </p>
+    <div class="finale-cta">
+      <a href="play.html" class="btn-marquee">Begin the Reverie</a>
+    </div>
+  </div>
+</section>
+
+<div data-slot="footer"></div>
+
+<script src="site/site.js"></script>
+</body>
+</html>

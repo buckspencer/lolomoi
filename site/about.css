@@ -1,0 +1,185 @@
+/* ============ ABOUT PAGE ============ */
+
+.about-hero {
+  text-align: center;
+  padding: 80px 24px 48px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+.about-title {
+  font-family: 'Poiret One', sans-serif;
+  font-weight: 400;
+  font-size: clamp(48px, 8vw, 100px);
+  line-height: 0.95;
+  color: var(--paper);
+  margin: 24px 0;
+  text-shadow: 0 0 30px rgba(212, 168, 75, 0.25);
+}
+
+.about-prose {
+  font-size: 20px;
+  line-height: 1.8;
+  text-align: left;
+}
+.about-prose p { margin-bottom: 1.4em; }
+.about-prose .italic {
+  text-align: center;
+  font-size: 22px;
+  margin: 1.6em 0;
+  color: var(--gold);
+}
+
+/* Pull-quote — typewritten, framed */
+.about-pull {
+  position: relative;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 22px;
+  line-height: 1.5;
+  color: var(--paper);
+  text-align: center;
+  margin: 48px 0;
+  padding: 36px 24px;
+  border-top: 1px solid var(--gold-deep);
+  border-bottom: 1px solid var(--gold-deep);
+}
+.about-pull::before {
+  content: '"';
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--ink);
+  padding: 0 16px;
+  font-family: 'Limelight', serif;
+  font-size: 36px;
+  color: var(--gold);
+  line-height: 1;
+}
+.about-pull cite {
+  display: block;
+  margin-top: 16px;
+  font-size: 13px;
+  font-style: normal;
+  letter-spacing: 0.18em;
+  color: var(--gold-bright);
+  text-transform: uppercase;
+  font-family: 'Cinzel', serif;
+}
+
+/* ============ HOUSE RULES ============ */
+.house-rules {
+  padding-top: 48px;
+}
+.rules-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.rules-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px 48px;
+}
+
+.rule {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 16px;
+  align-items: start;
+}
+.rule-num {
+  font-family: 'Cinzel', serif;
+  font-style: italic;
+  font-size: 24px;
+  color: var(--gold);
+  line-height: 1;
+  padding-top: 4px;
+  min-width: 28px;
+  text-align: right;
+}
+.rule-body {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--paper-deep);
+}
+.rule-body strong {
+  color: var(--paper);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.rule-body em {
+  font-family: 'Cinzel', serif;
+  font-style: normal;
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+
+/* ============ CREDITS ============ */
+.credits-header { text-align: center; margin-bottom: 48px; }
+.credits-title {
+  font-family: 'Poiret One', sans-serif;
+  font-weight: 400;
+  font-size: clamp(28px, 4vw, 44px);
+  color: var(--paper);
+  margin: 16px 0;
+}
+
+.credits-list {
+  border-top: 1px solid var(--gold-deep);
+  border-bottom: 1px solid var(--gold-deep);
+  padding: 8px 0;
+}
+.credit-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 24px;
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(212, 168, 75, 0.1);
+  align-items: baseline;
+}
+.credit-row:last-child { border-bottom: none; }
+
+.credit-role {
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  letter-spacing: 0.25em;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+.credit-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  font-style: italic;
+  color: var(--paper-deep);
+}
+.credit-name a { color: var(--gold-bright); border-bottom: 1px dotted var(--gold-deep); }
+.credit-name a:hover { color: var(--paper); }
+
+.credits-coda {
+  text-align: center;
+  margin: 48px 0 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 18px;
+  color: var(--paper-deep);
+  line-height: 1.7;
+}
+.credits-coda p { margin-bottom: 0.4em; }
+
+.about-cta { margin-top: 64px; }
+
+/* ============ MOBILE ============ */
+@media (max-width: 720px) {
+  .about-hero { padding: 56px 20px 32px; }
+  .about-prose { font-size: 18px; }
+  .about-pull { font-size: 18px; padding: 28px 16px; margin: 32px 0; }
+
+  .rules-grid { grid-template-columns: 1fr; gap: 20px; }
+
+  .credit-row { grid-template-columns: 1fr; gap: 4px; padding: 16px 0; }
+  .credit-name { font-size: 16px; }
+}

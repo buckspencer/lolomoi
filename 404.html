@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page Not Found — lolomoi</title>
+<meta name="description" content="The room you sought does not appear in any extant blueprint of the salon.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="site/playbill.css">
+<style>
+  .lost {
+    min-height: calc(100vh - 60px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 24px;
+    text-align: center;
+  }
+  .lost-inner { max-width: 640px; }
+
+  .lost-numeral {
+    font-family: 'Poiret One', sans-serif;
+    font-size: clamp(72px, 12vw, 120px);
+    line-height: 0.85;
+    color: var(--paper);
+    text-shadow: 0 0 40px rgba(212, 168, 75, 0.3);
+    margin: 8px 0 16px;
+    letter-spacing: 0.06em;
+    opacity: 0.85;
+  }
+
+  .lost-stamp {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 14px;
+    letter-spacing: 0.4em;
+    color: var(--oxblood);
+    text-transform: uppercase;
+    border: 2px solid var(--oxblood);
+    padding: 8px 22px;
+    margin: 16px 0 32px;
+    transform: rotate(-3deg);
+    opacity: 0.85;
+  }
+
+  .lost-title {
+    font-family: 'Poiret One', sans-serif;
+    font-size: clamp(28px, 4vw, 44px);
+    color: var(--paper);
+    margin: 24px 0;
+    line-height: 1.2;
+  }
+
+  .lost-prose {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 19px;
+    line-height: 1.7;
+    color: var(--paper-deep);
+    margin: 24px auto 40px;
+    max-width: 44ch;
+  }
+
+  .lost-illustration {
+    margin: 24px auto 16px;
+    max-width: 480px;
+  }
+  .lost-illustration svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .lost-illustration .bulb-glow {
+    animation: flicker 4s infinite;
+    transform-origin: center;
+  }
+  @keyframes flicker {
+    0%, 18%, 22%, 25%, 53%, 57%, 100% { opacity: 1; }
+    20%, 24%, 55% { opacity: 0.4; }
+  }
+
+  .lost-cta {
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+</style>
+</head>
+<body>
+
+<div data-slot="header"></div>
+
+<section class="lost">
+  <div class="lost-inner">
+    <div class="deco-eyebrow">— A Discrepancy in the Floor Plan —</div>
+    <div class="lost-stamp">Misfiled · 404</div>
+
+    <!-- Gorey-style illustration: lost figure in an empty hallway -->
+    <div class="lost-illustration" aria-hidden="true">
+      <svg viewBox="0 0 480 320" fill="none" stroke="#d4a84b" stroke-width="0.8" stroke-linecap="round">
+        <!-- Hallway perspective lines (vanishing point at center) -->
+        <g opacity="0.35">
+          <!-- Floor lines -->
+          <line x1="0" y1="320" x2="240" y2="180"/>
+          <line x1="60" y1="320" x2="240" y2="184"/>
+          <line x1="120" y1="320" x2="240" y2="188"/>
+          <line x1="480" y1="320" x2="240" y2="180"/>
+          <line x1="420" y1="320" x2="240" y2="184"/>
+          <line x1="360" y1="320" x2="240" y2="188"/>
+
+          <!-- Ceiling lines -->
+          <line x1="0" y1="0" x2="240" y2="140"/>
+          <line x1="60" y1="0" x2="240" y2="142"/>
+          <line x1="480" y1="0" x2="240" y2="140"/>
+          <line x1="420" y1="0" x2="240" y2="142"/>
+
+          <!-- Walls (vertical recession marks) -->
+          <line x1="0" y1="0" x2="0" y2="320"/>
+          <line x1="120" y1="40" x2="120" y2="280"/>
+          <line x1="180" y1="80" x2="180" y2="240"/>
+          <line x1="220" y1="120" x2="220" y2="200"/>
+          <line x1="480" y1="0" x2="480" y2="320"/>
+          <line x1="360" y1="40" x2="360" y2="280"/>
+          <line x1="300" y1="80" x2="300" y2="240"/>
+          <line x1="260" y1="120" x2="260" y2="200"/>
+        </g>
+
+        <!-- Floor cross-hatching for atmosphere -->
+        <g opacity="0.18" stroke-width="0.4">
+          <path d="M 40 240 L 110 220 M 50 250 L 130 225 M 80 280 L 150 240 M 100 300 L 170 250"/>
+          <path d="M 440 240 L 370 220 M 430 250 L 350 225 M 400 280 L 330 240 M 380 300 L 310 250"/>
+        </g>
+
+        <!-- Far doorway (the void) -->
+        <rect x="220" y="148" width="40" height="44" fill="#0a0908" stroke="#d4a84b" stroke-width="0.6"/>
+        <line x1="220" y1="148" x2="220" y2="192" stroke-width="1"/>
+        <line x1="260" y1="148" x2="260" y2="192" stroke-width="1"/>
+
+        <!-- Single hanging bulb above figure -->
+        <g class="bulb-glow">
+          <line x1="240" y1="0" x2="240" y2="68" stroke-width="0.6"/>
+          <ellipse cx="240" cy="74" rx="6" ry="8" fill="#1a1410"/>
+          <ellipse cx="240" cy="74" rx="6" ry="8" stroke-width="0.8"/>
+          <ellipse cx="240" cy="76" rx="3" ry="2" fill="#e8c574" opacity="0.6"/>
+          <!-- Light cone -->
+          <path d="M 234 80 L 200 200 L 280 200 L 246 80 Z" fill="#d4a84b" opacity="0.06"/>
+        </g>
+
+        <!-- The lost figure (Gorey-style) — long coat, top hat, standing forlornly -->
+        <g transform="translate(232, 184)">
+          <!-- Top hat -->
+          <rect x="-7" y="-4" width="14" height="10" fill="#0a0908" stroke-width="0.7"/>
+          <rect x="-9" y="6" width="18" height="2" fill="#0a0908" stroke-width="0.7"/>
+          <line x1="-7" y1="3" x2="7" y2="3" stroke-width="0.4" opacity="0.6"/>
+          <!-- Head (oval, hollow-cheeked) -->
+          <ellipse cx="0" cy="14" rx="5" ry="7" fill="#1a1410" stroke-width="0.7"/>
+          <!-- Eye dots -->
+          <circle cx="-2" cy="13" r="0.6" fill="#d4a84b"/>
+          <circle cx="2" cy="13" r="0.6" fill="#d4a84b"/>
+          <!-- Long mouth line -->
+          <line x1="-1.5" y1="17" x2="1.5" y2="17" stroke-width="0.5"/>
+          <!-- Long coat (trapezoid down to feet) -->
+          <path d="M -7 21 L -10 80 L 10 80 L 7 21 Z" fill="#0a0908" stroke-width="0.7"/>
+          <!-- Coat seam down middle -->
+          <line x1="0" y1="21" x2="0" y2="80" stroke-width="0.4" opacity="0.5"/>
+          <!-- Buttons -->
+          <circle cx="0" cy="32" r="0.7" fill="#d4a84b" opacity="0.6"/>
+          <circle cx="0" cy="42" r="0.7" fill="#d4a84b" opacity="0.6"/>
+          <circle cx="0" cy="52" r="0.7" fill="#d4a84b" opacity="0.6"/>
+          <!-- Coat cross-hatch (subtle) -->
+          <g opacity="0.3" stroke-width="0.3">
+            <line x1="-8" y1="40" x2="-2" y2="44"/>
+            <line x1="-9" y1="55" x2="-3" y2="58"/>
+            <line x1="-9" y1="70" x2="-2" y2="72"/>
+            <line x1="2" y1="44" x2="8" y2="40"/>
+            <line x1="3" y1="58" x2="9" y2="55"/>
+            <line x1="2" y1="72" x2="9" y2="70"/>
+          </g>
+          <!-- Small valise on the floor beside him -->
+          <rect x="11" y="74" width="8" height="6" fill="#0a0908" stroke-width="0.6"/>
+          <line x1="13" y1="74" x2="13" y2="72" stroke-width="0.5"/>
+          <line x1="17" y1="74" x2="17" y2="72" stroke-width="0.5"/>
+          <path d="M 13 72 Q 15 70 17 72" stroke-width="0.5"/>
+          <!-- Long shadow stretching backwards -->
+          <ellipse cx="0" cy="80" rx="14" ry="2" fill="#0a0908" opacity="0.6"/>
+        </g>
+
+        <!-- Drifting question mark above him (faint, in script) -->
+        <text x="252" y="160" font-family="Cormorant Garamond, serif" font-style="italic" font-size="20" fill="#d4a84b" opacity="0.6">?</text>
+      </svg>
+    </div>
+
+    <div class="lost-numeral">404</div>
+
+    <div class="deco-divider"><span>✦</span></div>
+
+    <h1 class="lost-title">This Room Is Not in the Programme.</h1>
+
+    <p class="lost-prose">
+      The salon's architects, while otherwise meticulous, occasionally drafted rooms that were
+      never built. We regret to inform you that you have wandered into one.
+    </p>
+
+    <div class="lost-cta">
+      <a href="index.html" class="btn-marquee">Return to the Lobby</a>
+      <a href="play.html" class="btn-ghost">Step Inside</a>
+    </div>
+  </div>
+</section>
+
+<div data-slot="footer"></div>
+
+<script src="site/site.js"></script>
+</body>
+</html>

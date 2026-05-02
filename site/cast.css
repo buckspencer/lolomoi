@@ -1,0 +1,186 @@
+/* ============ CAST PAGE ============ */
+
+.cast-hero {
+  text-align: center;
+  padding: 80px 24px 48px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+.cast-hero-title {
+  font-family: 'Poiret One', sans-serif;
+  font-weight: 400;
+  font-size: clamp(56px, 10vw, 120px);
+  line-height: 0.9;
+  color: var(--paper);
+  margin: 24px 0 36px;
+  text-shadow: 0 0 30px rgba(212, 168, 75, 0.25);
+}
+.cast-hero-prose {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 19px;
+  color: var(--paper-deep);
+  line-height: 1.7;
+  max-width: 56ch;
+  margin: 0 auto;
+}
+
+/* ============ ENTRIES ============ */
+.cast-entry {
+  display: grid;
+  grid-template-columns: minmax(280px, 380px) 1fr;
+  gap: 64px;
+  align-items: center;
+  max-width: 1080px;
+  margin: 80px auto;
+  padding: 0 32px;
+}
+.cast-entry.reverse {
+  grid-template-columns: 1fr minmax(280px, 380px);
+}
+.cast-entry.reverse .cast-portrait-frame { order: 2; }
+.cast-entry.reverse .cast-bio { order: 1; text-align: right; }
+.cast-entry.reverse .cast-stats { justify-content: flex-end; }
+
+/* portrait frame — a museum plate */
+.cast-portrait-frame {
+  position: relative;
+  aspect-ratio: 3/4;
+  background:
+    radial-gradient(ellipse at 50% 30%, #1a1410 0%, #0a0908 80%);
+  border: 2px solid var(--gold-deep);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 24px 0 48px;
+  box-shadow:
+    inset 0 0 60px rgba(0,0,0,0.7),
+    0 12px 32px rgba(0,0,0,0.5);
+}
+.cast-portrait-frame::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(212, 168, 75, 0.25);
+  pointer-events: none;
+}
+
+.portrait-mount {
+  transform: scale(4.5);
+  transform-origin: center bottom;
+  margin-bottom: 24px;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.5));
+}
+
+.cast-portrait-plate {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'Cinzel', serif;
+  font-size: 9px;
+  letter-spacing: 0.4em;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+
+/* bio side */
+.cast-numeral {
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  font-size: 64px;
+  color: var(--gold-deep);
+  line-height: 1;
+  margin-bottom: 8px;
+  text-shadow: 0 0 20px rgba(212, 168, 75, 0.2);
+}
+.cast-name {
+  font-family: 'Poiret One', sans-serif;
+  font-weight: 400;
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1;
+  color: var(--paper);
+  margin-bottom: 8px;
+}
+.cast-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 17px;
+  color: var(--gold-bright);
+  margin-bottom: 24px;
+  letter-spacing: 0.04em;
+}
+
+.cast-prose {
+  margin-bottom: 32px;
+}
+.cast-prose .prose,
+.prose {
+  text-align: inherit;
+}
+.cast-entry .prose {
+  max-width: none;
+}
+.cast-entry.reverse .cast-prose .opener::first-letter {
+  float: right;
+  padding: 4px 0 0 8px;
+}
+
+.cast-stats {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.cast-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.cast-stat-label {
+  font-family: 'Cinzel', serif;
+  font-size: 10px;
+  letter-spacing: 0.28em;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+.cast-stat-pips {
+  display: flex;
+  gap: 4px;
+  color: #3a342a;
+  font-size: 11px;
+}
+.pip.lit { color: var(--gold); text-shadow: 0 0 4px rgba(212, 168, 75, 0.6); }
+
+/* ============ THE GOONS NOTE ============ */
+.goons {
+  text-align: center;
+  max-width: 720px;
+  margin: 64px auto 0;
+}
+.goons-header { margin-bottom: 32px; }
+.goons-prose {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.cast-cta { margin-top: 80px; }
+
+/* ============ MOBILE ============ */
+@media (max-width: 860px) {
+  .cast-entry,
+  .cast-entry.reverse {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    text-align: center;
+    margin: 56px auto;
+  }
+  .cast-entry.reverse .cast-portrait-frame { order: 1; }
+  .cast-entry.reverse .cast-bio { order: 2; text-align: center; }
+  .cast-entry.reverse .cast-stats,
+  .cast-stats { justify-content: center; }
+  .cast-portrait-frame { max-width: 320px; margin: 0 auto; }
+  .cast-prose .opener::first-letter { float: none; padding: 0; font-size: 2em; }
+  .cast-entry.reverse .cast-prose .opener::first-letter { float: none; padding: 0; }
+  .portrait-mount { transform: scale(3.5); }
+  .cast-hero { padding: 56px 20px 32px; }
+}
